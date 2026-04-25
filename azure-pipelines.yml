@@ -2,10 +2,10 @@ trigger:
 - main
 
 pool:
-  name: epicbook-pool
+  name: epic-book-pool
 
 variables:
-  serviceConnection: 'epicbook-azure-rm'
+  serviceConnection: 'epic-book-service-connection'
   tfVersion: '1.6.6'
 
 stages:
